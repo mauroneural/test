@@ -37,7 +37,7 @@ function generateMockRestaurants(query, lat, lng) {
       break;
     }
   }
-  // Also catch pizza standalone
+  // Handle standalone pizza keyword
   if (lowerQuery.includes("pizza") && detectedCuisine === "varied") {
     detectedCuisine = "italian";
   }
