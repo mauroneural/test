@@ -5,10 +5,10 @@ import "./styles.css";
 // CONSTANTS & STORAGE KEYS
 // ============================================================
 const STORAGE_KEYS = {
-  FAVORITES: "rai_favorites",
-  PROFILE: "rai_profile",
-  HISTORY: "rai_history",
-  ONBOARDED: "rai_onboarded",
+  FAVORITES: "restaurantai_favorites",
+  PROFILE: "restaurantai_profile",
+  HISTORY: "restaurantai_history",
+  ONBOARDED: "restaurantai_onboarded",
 };
 
 // ============================================================
